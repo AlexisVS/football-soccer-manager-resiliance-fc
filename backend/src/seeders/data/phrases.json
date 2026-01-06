@@ -1,0 +1,404 @@
+{
+  "phrases": [
+    {
+      "id": "injured_star",
+      "translations": {
+        "fr": "Ton meilleur joueur se blesse à l'échauffement pour 3 mois",
+        "en": "Your best player gets injured during warm-up for 3 months",
+        "es": "Tu mejor jugador se lesiona en el calentamiento por 3 meses",
+        "de": "Dein bester Spieler verletzt sich beim Aufwärmen für 3 Monate",
+        "it": "Il tuo miglior giocatore si infortuna nel riscaldamento per 3 mesi"
+      }
+    },
+    {
+      "id": "transfer_ban",
+      "translations": {
+        "fr": "Interdiction de transfert pour les 2 prochaines fenêtres",
+        "en": "Transfer ban for the next 2 windows",
+        "es": "Prohibición de fichajes para las próximas 2 ventanas",
+        "de": "Transfersperre für die nächsten 2 Fenster",
+        "it": "Blocco del mercato per le prossime 2 finestre"
+      }
+    },
+    {
+      "id": "budget_cut",
+      "translations": {
+        "fr": "Le président divise ton budget par 2",
+        "en": "The chairman cuts your budget in half",
+        "es": "El presidente reduce tu presupuesto a la mitad",
+        "de": "Der Präsident halbiert dein Budget",
+        "it": "Il presidente dimezza il tuo budget"
+      }
+    },
+    {
+      "id": "captain_leaves",
+      "translations": {
+        "fr": "Ton capitaine demande un transfert et refuse de jouer",
+        "en": "Your captain requests a transfer and refuses to play",
+        "es": "Tu capitán pide un traspaso y se niega a jugar",
+        "de": "Dein Kapitän fordert einen Transfer und weigert sich zu spielen",
+        "it": "Il tuo capitano chiede la cessione e rifiuta di giocare"
+      }
+    },
+    {
+      "id": "board_expectations",
+      "translations": {
+        "fr": "Le conseil fixe l'objectif de remporter le championnat dès la première saison",
+        "en": "The board expects you to win the league in your first season",
+        "es": "La directiva espera que ganes la liga en tu primera temporada",
+        "de": "Der Vorstand erwartet den Meistertitel in der ersten Saison",
+        "it": "La dirigenza si aspetta che tu vinca il campionato nella prima stagione"
+      }
+    },
+    {
+      "id": "youth_only",
+      "translations": {
+        "fr": "Tu ne peux aligner que des joueurs de moins de 21 ans",
+        "en": "You can only field players under 21 years old",
+        "es": "Solo puedes alinear jugadores menores de 21 años",
+        "de": "Du darfst nur Spieler unter 21 Jahren aufstellen",
+        "it": "Puoi schierare solo giocatori sotto i 21 anni"
+      }
+    },
+    {
+      "id": "keeper_curse",
+      "translations": {
+        "fr": "Tous tes gardiens ont moins de 10 en arrêts",
+        "en": "All your goalkeepers have less than 10 in shot stopping",
+        "es": "Todos tus porteros tienen menos de 10 en paradas",
+        "de": "Alle deine Torwarte haben unter 10 bei Paraden",
+        "it": "Tutti i tuoi portieri hanno meno di 10 in parate"
+      }
+    },
+    {
+      "id": "no_tactics",
+      "translations": {
+        "fr": "Tu dois jouer avec une tactique aléatoire pendant 10 matchs",
+        "en": "You must play with a random tactic for 10 matches",
+        "es": "Debes jugar con una táctica aleatoria durante 10 partidos",
+        "de": "Du musst 10 Spiele mit einer zufälligen Taktik spielen",
+        "it": "Devi giocare con una tattica casuale per 10 partite"
+      }
+    },
+    {
+      "id": "scandal",
+      "translations": {
+        "fr": "Un scandale éclate : 3 joueurs clés sont suspendus 5 matchs",
+        "en": "A scandal breaks out: 3 key players are suspended for 5 games",
+        "es": "Estalla un escándalo: 3 jugadores clave suspendidos 5 partidos",
+        "de": "Ein Skandal bricht aus: 3 Schlüsselspieler für 5 Spiele gesperrt",
+        "it": "Scoppia uno scandalo: 3 giocatori chiave sospesi per 5 partite"
+      }
+    },
+    {
+      "id": "wage_crisis",
+      "translations": {
+        "fr": "Masse salariale dépassée de 50% - vends des joueurs immédiatement",
+        "en": "Wage budget exceeded by 50% - sell players immediately",
+        "es": "Presupuesto salarial excedido en 50% - vende jugadores inmediatamente",
+        "de": "Gehaltsbudget um 50% überschritten - verkaufe sofort Spieler",
+        "it": "Budget salariale superato del 50% - vendi giocatori immediatamente"
+      }
+    },
+    {
+      "id": "morale_crash",
+      "translations": {
+        "fr": "Le moral de l'équipe est au plus bas après une défaite 7-0",
+        "en": "Team morale is at rock bottom after a 7-0 defeat",
+        "es": "La moral del equipo está por los suelos tras una derrota 7-0",
+        "de": "Die Mannschaftsmoral ist nach einer 7-0 Niederlage am Boden",
+        "it": "Il morale della squadra è a terra dopo una sconfitta per 7-0"
+      }
+    },
+    {
+      "id": "no_signings",
+      "translations": {
+        "fr": "Tu ne peux pas recruter de joueurs cette saison",
+        "en": "You cannot sign any players this season",
+        "es": "No puedes fichar jugadores esta temporada",
+        "de": "Du kannst diese Saison keine Spieler verpflichten",
+        "it": "Non puoi acquistare giocatori questa stagione"
+      }
+    },
+    {
+      "id": "fire_staff",
+      "translations": {
+        "fr": "Tu dois virer tout ton staff technique et repartir de zéro",
+        "en": "You must fire all your coaching staff and start from scratch",
+        "es": "Debes despedir a todo tu cuerpo técnico y empezar de cero",
+        "de": "Du musst dein gesamtes Trainerteam entlassen und neu anfangen",
+        "it": "Devi licenziare tutto lo staff tecnico e ricominciare da zero"
+      }
+    },
+    {
+      "id": "relegation_zone",
+      "translations": {
+        "fr": "Tu commences avec -10 points au classement",
+        "en": "You start with -10 points in the league",
+        "es": "Empiezas con -10 puntos en la liga",
+        "de": "Du startest mit -10 Punkten in der Liga",
+        "it": "Inizi con -10 punti in classifica"
+      }
+    },
+    {
+      "id": "no_loans",
+      "translations": {
+        "fr": "Tu ne peux ni prêter ni emprunter de joueurs",
+        "en": "You cannot loan in or loan out any players",
+        "es": "No puedes ceder ni recibir jugadores en préstamo",
+        "de": "Du kannst keine Spieler verleihen oder ausleihen",
+        "it": "Non puoi prestare né prendere giocatori in prestito"
+      }
+    },
+    {
+      "id": "wonderkid_poached",
+      "translations": {
+        "fr": "Ton meilleur jeune est débauché par le Real Madrid",
+        "en": "Your best youngster is poached by Real Madrid",
+        "es": "Tu mejor joven es fichado por el Real Madrid",
+        "de": "Dein bestes Talent wird von Real Madrid abgeworben",
+        "it": "Il tuo miglior giovane viene rubato dal Real Madrid"
+      }
+    },
+    {
+      "id": "stadium_disaster",
+      "translations": {
+        "fr": "Ton stade est en travaux - joue à l'extérieur pendant 6 mois",
+        "en": "Your stadium is under construction - play away for 6 months",
+        "es": "Tu estadio está en obras - juega fuera durante 6 meses",
+        "de": "Dein Stadion wird renoviert - 6 Monate nur Auswärtsspiele",
+        "it": "Il tuo stadio è in costruzione - gioca fuori casa per 6 mesi"
+      }
+    },
+    {
+      "id": "takeover_chaos",
+      "translations": {
+        "fr": "Nouveau propriétaire qui ne connaît rien au football",
+        "en": "New owner who knows nothing about football",
+        "es": "Nuevo propietario que no sabe nada de fútbol",
+        "de": "Neuer Besitzer der nichts von Fußball versteht",
+        "it": "Nuovo proprietario che non capisce nulla di calcio"
+      }
+    },
+    {
+      "id": "injury_crisis",
+      "translations": {
+        "fr": "5 titulaires sont blessés pour le premier mois",
+        "en": "5 starters are injured for the first month",
+        "es": "5 titulares lesionados el primer mes",
+        "de": "5 Stammspieler fallen im ersten Monat aus",
+        "it": "5 titolari infortunati per il primo mese"
+      }
+    },
+    {
+      "id": "no_scouts",
+      "translations": {
+        "fr": "Tu dois jouer sans recruteurs pendant toute la saison",
+        "en": "You must play without scouts for the entire season",
+        "es": "Debes jugar sin ojeadores durante toda la temporada",
+        "de": "Du musst die ganze Saison ohne Scouts spielen",
+        "it": "Devi giocare senza osservatori per tutta la stagione"
+      }
+    },
+    {
+      "id": "sell_best_player",
+      "translations": {
+        "fr": "Tu dois vendre ton meilleur joueur au rival direct",
+        "en": "You must sell your best player to your direct rival",
+        "es": "Debes vender tu mejor jugador al rival directo",
+        "de": "Du musst deinen besten Spieler an den direkten Rivalen verkaufen",
+        "it": "Devi vendere il tuo miglior giocatore alla rivale diretta"
+      }
+    },
+    {
+      "id": "league_cup_only",
+      "translations": {
+        "fr": "Tu dois aligner une équipe B en championnat et garder les titulaires pour les coupes",
+        "en": "You must field a B team in the league and save starters for cups",
+        "es": "Debes alinear equipo B en liga y guardar titulares para copas",
+        "de": "Du musst die B-Elf in der Liga spielen und die Stammelf für Pokalspiele aufsparen",
+        "it": "Devi schierare la squadra B in campionato e tenere i titolari per le coppe"
+      }
+    },
+    {
+      "id": "no_foreign_players",
+      "translations": {
+        "fr": "Tu ne peux aligner que des joueurs de la nationalité du club",
+        "en": "You can only field players of the club's nationality",
+        "es": "Solo puedes alinear jugadores de la nacionalidad del club",
+        "de": "Du darfst nur Spieler der Klubnationalität aufstellen",
+        "it": "Puoi schierare solo giocatori della nazionalità del club"
+      }
+    },
+    {
+      "id": "press_nightmare",
+      "translations": {
+        "fr": "La presse te déteste - chaque erreur fait la une",
+        "en": "The press hates you - every mistake makes headlines",
+        "es": "La prensa te odia - cada error es portada",
+        "de": "Die Presse hasst dich - jeder Fehler wird zur Schlagzeile",
+        "it": "La stampa ti odia - ogni errore fa notizia"
+      }
+    },
+    {
+      "id": "training_facilities_broken",
+      "translations": {
+        "fr": "Centre d'entraînement fermé pour 3 mois - entraînement limité",
+        "en": "Training ground closed for 3 months - limited training",
+        "es": "Centro de entrenamiento cerrado 3 meses - entrenamiento limitado",
+        "de": "Trainingsgelände 3 Monate geschlossen - begrenztes Training",
+        "it": "Centro allenamento chiuso per 3 mesi - allenamento limitato"
+      }
+    },
+    {
+      "id": "losing_streak",
+      "translations": {
+        "fr": "Tu dois perdre tes 5 premiers matchs intentionnellement",
+        "en": "You must intentionally lose your first 5 matches",
+        "es": "Debes perder tus primeros 5 partidos intencionalmente",
+        "de": "Du musst deine ersten 5 Spiele absichtlich verlieren",
+        "it": "Devi perdere intenzionalmente le prime 5 partite"
+      }
+    },
+    {
+      "id": "no_substitutes",
+      "translations": {
+        "fr": "Tu ne peux pas faire de remplacements pendant 10 matchs",
+        "en": "You cannot make any substitutions for 10 matches",
+        "es": "No puedes hacer sustituciones durante 10 partidos",
+        "de": "Du darfst 10 Spiele lang keine Auswechslungen machen",
+        "it": "Non puoi fare sostituzioni per 10 partite"
+      }
+    },
+    {
+      "id": "sell_3_starters",
+      "translations": {
+        "fr": "Tu dois vendre 3 titulaires dans le premier mois",
+        "en": "You must sell 3 starters in the first month",
+        "es": "Debes vender 3 titulares en el primer mes",
+        "de": "Du musst 3 Stammspieler im ersten Monat verkaufen",
+        "it": "Devi vendere 3 titolari nel primo mese"
+      }
+    },
+    {
+      "id": "old_players_only",
+      "translations": {
+        "fr": "Tu ne peux aligner que des joueurs de plus de 30 ans",
+        "en": "You can only field players over 30 years old",
+        "es": "Solo puedes alinear jugadores mayores de 30 años",
+        "de": "Du darfst nur Spieler über 30 Jahre aufstellen",
+        "it": "Puoi schierare solo giocatori over 30"
+      }
+    },
+    {
+      "id": "no_star_player",
+      "translations": {
+        "fr": "Tu ne peux pas utiliser ton joueur le mieux noté de la saison",
+        "en": "You cannot use your highest-rated player this season",
+        "es": "No puedes usar tu jugador mejor valorado esta temporada",
+        "de": "Du darfst deinen bestbewerteten Spieler diese Saison nicht einsetzen",
+        "it": "Non puoi usare il tuo giocatore con la valutazione più alta questa stagione"
+      }
+    },
+    {
+      "id": "fan_protest",
+      "translations": {
+        "fr": "Les supporters boycottent les matchs à domicile pendant 2 mois",
+        "en": "Fans boycott home games for 2 months",
+        "es": "Los aficionados boicotean los partidos en casa durante 2 meses",
+        "de": "Fans boykottieren 2 Monate lang Heimspiele",
+        "it": "I tifosi boicottano le partite casalinghe per 2 mesi"
+      }
+    },
+    {
+      "id": "no_goalkeeper_sub",
+      "translations": {
+        "fr": "Si ton gardien est expulsé, un joueur de champ doit aller au but",
+        "en": "If your goalkeeper is sent off, a field player must go in goal",
+        "es": "Si tu portero es expulsado, un jugador de campo debe ir a la portería",
+        "de": "Wenn dein Torwart vom Platz fliegt, muss ein Feldspieler ins Tor",
+        "it": "Se il tuo portiere viene espulso, un giocatore di campo deve andare in porta"
+      }
+    },
+    {
+      "id": "loan_army_return",
+      "translations": {
+        "fr": "Tous les joueurs en prêt reviennent - tu dois les intégrer ou les vendre",
+        "en": "All loaned players return - you must integrate or sell them",
+        "es": "Todos los cedidos regresan - debes integrarlos o venderlos",
+        "de": "Alle ausgeliehenen Spieler kehren zurück - integriere oder verkaufe sie",
+        "it": "Tutti i giocatori in prestito tornano - devi integrarli o venderli"
+      }
+    },
+    {
+      "id": "minimum_wage",
+      "translations": {
+        "fr": "Tu ne peux offrir que le salaire minimum à tous les joueurs",
+        "en": "You can only offer minimum wage to all players",
+        "es": "Solo puedes ofrecer el salario mínimo a todos los jugadores",
+        "de": "Du kannst allen Spielern nur den Mindestlohn anbieten",
+        "it": "Puoi offrire solo il salario minimo a tutti i giocatori"
+      }
+    },
+    {
+      "id": "random_formation",
+      "translations": {
+        "fr": "Tu dois utiliser une formation différente à chaque match",
+        "en": "You must use a different formation every match",
+        "es": "Debes usar una formación diferente en cada partido",
+        "de": "Du musst jedes Spiel eine andere Formation nutzen",
+        "it": "Devi usare una formazione diversa ad ogni partita"
+      }
+    },
+    {
+      "id": "no_training",
+      "translations": {
+        "fr": "Tu ne peux pas modifier l'entraînement pendant 6 mois",
+        "en": "You cannot modify training for 6 months",
+        "es": "No puedes modificar el entrenamiento durante 6 meses",
+        "de": "Du darfst 6 Monate das Training nicht ändern",
+        "it": "Non puoi modificare l'allenamento per 6 mesi"
+      }
+    },
+    {
+      "id": "cup_focus",
+      "translations": {
+        "fr": "Tu dois atteindre au moins les demi-finales de toutes les coupes",
+        "en": "You must reach at least the semi-finals of all cups",
+        "es": "Debes alcanzar al menos las semifinales de todas las copas",
+        "de": "Du musst mindestens das Halbfinale aller Pokale erreichen",
+        "it": "Devi raggiungere almeno le semifinali di tutte le coppe"
+      }
+    },
+    {
+      "id": "no_penalty_takers",
+      "translations": {
+        "fr": "Ton tireur de penalty doit être ton pire tireur",
+        "en": "Your penalty taker must be your worst penalty taker",
+        "es": "Tu lanzador de penaltis debe ser el peor lanzador",
+        "de": "Dein Elfmeterschütze muss dein schlechtester sein",
+        "it": "Il tuo rigorista deve essere il peggior tiratore"
+      }
+    },
+    {
+      "id": "defensive_only",
+      "translations": {
+        "fr": "Tu dois jouer en défensif pendant 15 matchs",
+        "en": "You must play defensively for 15 matches",
+        "es": "Debes jugar a la defensiva durante 15 partidos",
+        "de": "Du musst 15 Spiele defensiv spielen",
+        "it": "Devi giocare in difesa per 15 partite"
+      }
+    },
+    {
+      "id": "release_clause",
+      "translations": {
+        "fr": "Tous tes joueurs ont une clause libératoire de 1€",
+        "en": "All your players have a €1 release clause",
+        "es": "Todos tus jugadores tienen una cláusula de rescisión de 1€",
+        "de": "Alle deine Spieler haben eine 1€ Ausstiegsklausel",
+        "it": "Tutti i tuoi giocatori hanno una clausola rescissoria di 1€"
+      }
+    }
+  ]
+}

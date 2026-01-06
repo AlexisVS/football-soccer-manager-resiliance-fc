@@ -1,0 +1,198 @@
+{
+  "teams": [
+    {
+      "id": "133606",
+      "name": "Bolton Wanderers",
+      "shortName": "BOL",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133606.png"
+    },
+    {
+      "id": "133607",
+      "name": "Wigan Athletic",
+      "shortName": "WIG",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133607.png"
+    },
+    {
+      "id": "133618",
+      "name": "Blackpool",
+      "shortName": "BLK",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133618.png"
+    },
+    {
+      "id": "133620",
+      "name": "Doncaster Rovers",
+      "shortName": "DNR",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133620.png"
+    },
+    {
+      "id": "133630",
+      "name": "Barnsley",
+      "shortName": "BRS",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133630.png"
+    },
+    {
+      "id": "133631",
+      "name": "Peterborough United",
+      "shortName": "PTU",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133631.png"
+    },
+    {
+      "id": "133633",
+      "name": "Reading",
+      "shortName": "RDG",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133633.png"
+    },
+    {
+      "id": "133637",
+      "name": "Cardiff City",
+      "shortName": "CDF",
+      "country": "Wales",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133637.png"
+    },
+    {
+      "id": "133836",
+      "name": "Plymouth Argyle",
+      "shortName": "PLA",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133836.png"
+    },
+    {
+      "id": "133888",
+      "name": "Luton Town",
+      "shortName": "LUT",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133888.png"
+    },
+    {
+      "id": "133932",
+      "name": "Huddersfield Town",
+      "shortName": "HDD",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/133932.png"
+    },
+    {
+      "id": "134189",
+      "name": "Bradford City",
+      "shortName": "BDC",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134189.png"
+    },
+    {
+      "id": "134231",
+      "name": "Rotherham United",
+      "shortName": "RTU",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134231.png"
+    },
+    {
+      "id": "134241",
+      "name": "AFC Wimbledon",
+      "shortName": "AWM",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134241.png"
+    },
+    {
+      "id": "134258",
+      "name": "Stockport County",
+      "shortName": "STO",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134258.png"
+    },
+    {
+      "id": "134365",
+      "name": "Exeter City",
+      "shortName": "EXE",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134365.png"
+    },
+    {
+      "id": "134367",
+      "name": "Leyton Orient",
+      "shortName": "LEY",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134367.png"
+    },
+    {
+      "id": "134370",
+      "name": "Northampton Town",
+      "shortName": "NHT",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134370.png"
+    },
+    {
+      "id": "134375",
+      "name": "Port Vale",
+      "shortName": "PTV",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134375.png"
+    },
+    {
+      "id": "134376",
+      "name": "Burton Albion",
+      "shortName": "BRA",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134376.png"
+    },
+    {
+      "id": "134378",
+      "name": "Stevenage",
+      "shortName": "STV",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134378.png"
+    },
+    {
+      "id": "134381",
+      "name": "Mansfield Town",
+      "shortName": "MSF",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134381.png"
+    },
+    {
+      "id": "134382",
+      "name": "Wycombe Wanderers",
+      "shortName": "WYC",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/134382.png"
+    },
+    {
+      "id": "135900",
+      "name": "Lincoln City",
+      "shortName": "LNC",
+      "country": "England",
+      "league": "English Premier League",
+      "logoUrl": "/public/images/teams/135900.png"
+    }
+  ],
+  "source": "thesportsdb.com",
+  "timestamp": "2026-01-06T21:23:30.871Z"
+}

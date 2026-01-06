@@ -1,0 +1,358 @@
+{
+  "teams": [
+    {
+      "id": "pl-manu",
+      "name": "Manchester United",
+      "shortName": "Man Utd",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-manu.svg"
+    },
+    {
+      "id": "pl-liv",
+      "name": "Liverpool FC",
+      "shortName": "Liverpool",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-liv.svg"
+    },
+    {
+      "id": "pl-ars",
+      "name": "Arsenal FC",
+      "shortName": "Arsenal",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-ars.svg"
+    },
+    {
+      "id": "pl-che",
+      "name": "Chelsea FC",
+      "shortName": "Chelsea",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-che.svg"
+    },
+    {
+      "id": "pl-mci",
+      "name": "Manchester City",
+      "shortName": "Man City",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-mci.svg"
+    },
+    {
+      "id": "pl-tot",
+      "name": "Tottenham Hotspur",
+      "shortName": "Spurs",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-tot.svg"
+    },
+    {
+      "id": "pl-new",
+      "name": "Newcastle United",
+      "shortName": "Newcastle",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-new.svg"
+    },
+    {
+      "id": "pl-avl",
+      "name": "Aston Villa",
+      "shortName": "Aston Villa",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f9/Aston_Villa_FC_crest_%282016%29.svg"
+    },
+    {
+      "id": "pl-whu",
+      "name": "West Ham United",
+      "shortName": "West Ham",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-whu.svg"
+    },
+    {
+      "id": "pl-eve",
+      "name": "Everton FC",
+      "shortName": "Everton",
+      "country": "England",
+      "league": "Premier League",
+      "logoUrl": "/public/images/teams/pl-eve.svg"
+    },
+    {
+      "id": "liga-rma",
+      "name": "Real Madrid CF",
+      "shortName": "Real Madrid",
+      "country": "Spain",
+      "league": "La Liga",
+      "logoUrl": "/public/images/teams/liga-rma.svg"
+    },
+    {
+      "id": "liga-fcb",
+      "name": "FC Barcelona",
+      "shortName": "Barcelona",
+      "country": "Spain",
+      "league": "La Liga",
+      "logoUrl": "/public/images/teams/liga-fcb.svg"
+    },
+    {
+      "id": "liga-atm",
+      "name": "Atlético Madrid",
+      "shortName": "Atlético",
+      "country": "Spain",
+      "league": "La Liga",
+      "logoUrl": "/public/images/teams/liga-atm.svg"
+    },
+    {
+      "id": "liga-sev",
+      "name": "Sevilla FC",
+      "shortName": "Sevilla",
+      "country": "Spain",
+      "league": "La Liga",
+      "logoUrl": "/public/images/teams/liga-sev.svg"
+    },
+    {
+      "id": "liga-rsoc",
+      "name": "Real Sociedad",
+      "shortName": "Real Sociedad",
+      "country": "Spain",
+      "league": "La Liga",
+      "logoUrl": "/public/images/teams/liga-rsoc.svg"
+    },
+    {
+      "id": "liga-vil",
+      "name": "Villarreal CF",
+      "shortName": "Villarreal",
+      "country": "Spain",
+      "league": "La Liga",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/70/Villarreal_CF_logo.svg"
+    },
+    {
+      "id": "seriea-juv",
+      "name": "Juventus FC",
+      "shortName": "Juventus",
+      "country": "Italy",
+      "league": "Serie A",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Juventus_FC_2017_logo.svg"
+    },
+    {
+      "id": "seriea-acm",
+      "name": "AC Milan",
+      "shortName": "Milan",
+      "country": "Italy",
+      "league": "Serie A",
+      "logoUrl": "/public/images/teams/seriea-acm.svg"
+    },
+    {
+      "id": "seriea-int",
+      "name": "Inter Milan",
+      "shortName": "Inter",
+      "country": "Italy",
+      "league": "Serie A",
+      "logoUrl": "/public/images/teams/seriea-int.svg"
+    },
+    {
+      "id": "seriea-nap",
+      "name": "SSC Napoli",
+      "shortName": "Napoli",
+      "country": "Italy",
+      "league": "Serie A",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/SSC_Napoli.svg"
+    },
+    {
+      "id": "seriea-rom",
+      "name": "AS Roma",
+      "shortName": "Roma",
+      "country": "Italy",
+      "league": "Serie A",
+      "logoUrl": "/public/images/teams/seriea-rom.svg"
+    },
+    {
+      "id": "seriea-laz",
+      "name": "SS Lazio",
+      "shortName": "Lazio",
+      "country": "Italy",
+      "league": "Serie A",
+      "logoUrl": "/public/images/teams/seriea-laz.svg"
+    },
+    {
+      "id": "buli-bay",
+      "name": "Bayern Munich",
+      "shortName": "Bayern",
+      "country": "Germany",
+      "league": "Bundesliga",
+      "logoUrl": "/public/images/teams/buli-bay.svg"
+    },
+    {
+      "id": "buli-bvb",
+      "name": "Borussia Dortmund",
+      "shortName": "Dortmund",
+      "country": "Germany",
+      "league": "Bundesliga",
+      "logoUrl": "/public/images/teams/buli-bvb.svg"
+    },
+    {
+      "id": "buli-rbl",
+      "name": "RB Leipzig",
+      "shortName": "Leipzig",
+      "country": "Germany",
+      "league": "Bundesliga",
+      "logoUrl": "/public/images/teams/buli-rbl.svg"
+    },
+    {
+      "id": "buli-lev",
+      "name": "Bayer Leverkusen",
+      "shortName": "Leverkusen",
+      "country": "Germany",
+      "league": "Bundesliga",
+      "logoUrl": "/public/images/teams/buli-lev.svg"
+    },
+    {
+      "id": "buli-sch",
+      "name": "FC Schalke 04",
+      "shortName": "Schalke",
+      "country": "Germany",
+      "league": "Bundesliga",
+      "logoUrl": "/public/images/teams/buli-sch.svg"
+    },
+    {
+      "id": "buli-fra",
+      "name": "Eintracht Frankfurt",
+      "shortName": "Frankfurt",
+      "country": "Germany",
+      "league": "Bundesliga",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Eintracht_Frankfurt_Logo.svg"
+    },
+    {
+      "id": "ligue1-psg",
+      "name": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "country": "France",
+      "league": "Ligue 1",
+      "logoUrl": "/public/images/teams/ligue1-psg.svg"
+    },
+    {
+      "id": "ligue1-om",
+      "name": "Olympique Marseille",
+      "shortName": "Marseille",
+      "country": "France",
+      "league": "Ligue 1",
+      "logoUrl": "/public/images/teams/ligue1-om.svg"
+    },
+    {
+      "id": "ligue1-ol",
+      "name": "Olympique Lyon",
+      "shortName": "Lyon",
+      "country": "France",
+      "league": "Ligue 1",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a7/Olympique_Lyonnais.svg"
+    },
+    {
+      "id": "ligue1-asm",
+      "name": "AS Monaco",
+      "shortName": "Monaco",
+      "country": "France",
+      "league": "Ligue 1",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/3/38/AS_Monaco_FC.svg"
+    },
+    {
+      "id": "ligue1-lil",
+      "name": "LOSC Lille",
+      "shortName": "Lille",
+      "country": "France",
+      "league": "Ligue 1",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/3/3f/LOSC_Lille_logo.svg"
+    },
+    {
+      "id": "bel-bru",
+      "name": "Club Brugge KV",
+      "shortName": "Club Brugge",
+      "country": "Belgium",
+      "league": "Belgian Pro League",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d0/Club_Brugge_KV_logo.svg"
+    },
+    {
+      "id": "bel-and",
+      "name": "RSC Anderlecht",
+      "shortName": "Anderlecht",
+      "country": "Belgium",
+      "league": "Belgian Pro League",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/RSC_Anderlecht_logo.svg"
+    },
+    {
+      "id": "bel-gen",
+      "name": "KRC Genk",
+      "shortName": "Genk",
+      "country": "Belgium",
+      "league": "Belgian Pro League",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/a/a8/KRC_Genk_Logo.svg"
+    },
+    {
+      "id": "bel-std",
+      "name": "Standard Liège",
+      "shortName": "Standard",
+      "country": "Belgium",
+      "league": "Belgian Pro League",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/03/Standard_Li%C3%A8ge.svg"
+    },
+    {
+      "id": "bel-ant",
+      "name": "Royal Antwerp FC",
+      "shortName": "Antwerp",
+      "country": "Belgium",
+      "league": "Belgian Pro League",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/5/51/Royal_Antwerp_Football_Club_logo.svg"
+    },
+    {
+      "id": "ned-aja",
+      "name": "AFC Ajax",
+      "shortName": "Ajax",
+      "country": "Netherlands",
+      "league": "Eredivisie",
+      "logoUrl": "/public/images/teams/ned-aja.svg"
+    },
+    {
+      "id": "ned-psv",
+      "name": "PSV Eindhoven",
+      "shortName": "PSV",
+      "country": "Netherlands",
+      "league": "Eredivisie",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/0/05/PSV_Eindhoven.svg"
+    },
+    {
+      "id": "ned-fey",
+      "name": "Feyenoord Rotterdam",
+      "shortName": "Feyenoord",
+      "country": "Netherlands",
+      "league": "Eredivisie",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/9a/Feyenoord_logo.svg"
+    },
+    {
+      "id": "por-ben",
+      "name": "SL Benfica",
+      "shortName": "Benfica",
+      "country": "Portugal",
+      "league": "Primeira Liga",
+      "logoUrl": "/public/images/teams/por-ben.svg"
+    },
+    {
+      "id": "por-por",
+      "name": "FC Porto",
+      "shortName": "Porto",
+      "country": "Portugal",
+      "league": "Primeira Liga",
+      "logoUrl": "/public/images/teams/por-por.svg"
+    },
+    {
+      "id": "por-scp",
+      "name": "Sporting CP",
+      "shortName": "Sporting",
+      "country": "Portugal",
+      "league": "Primeira Liga",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e1/Sporting_Clube_de_Portugal_%28Logo%29.svg"
+    }
+  ],
+  "source": "curated-data",
+  "timestamp": "2026-01-06T21:25:39.500Z"
+}

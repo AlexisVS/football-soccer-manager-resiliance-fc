@@ -1,0 +1,157 @@
+{
+  "app": {
+    "name": "Resiliance FC",
+    "tagline": "Das Spiel unter Freunden"
+  },
+  "nav": {
+    "home": "Start",
+    "teams": "Teams",
+    "phrases": "Phrasen",
+    "addPhrase": "Hinzufügen",
+    "draw": "Ziehung",
+    "history": "Verlauf"
+  },
+  "home": {
+    "title": "Willkommen bei Resiliance FC",
+    "subtitle": "Wähle dein Team, codiere deine Phrasen und lass das Schicksal entscheiden!",
+    "stats": {
+      "teams": "Mannschaften",
+      "phrases": "Phrasen",
+      "draws": "Ziehungen"
+    },
+    "quickActions": {
+      "title": "Schnellaktionen",
+      "addPhrase": "Neue Phrase",
+      "startDraw": "Ziehung starten"
+    },
+    "recentDraws": {
+      "title": "Letzte Ziehungen",
+      "empty": "Noch keine Ziehungen",
+      "viewAll": "Alle anzeigen"
+    }
+  },
+  "teams": {
+    "title": "Mannschaften",
+    "search": "Mannschaft suchen...",
+    "filters": {
+      "all": "Alle",
+      "country": "Land",
+      "league": "Liga"
+    },
+    "empty": "Keine Mannschaften gefunden",
+    "count": "{{count}} Mannschaft",
+    "count_plural": "{{count}} Mannschaften"
+  },
+  "phrase": {
+    "title": "Phrase hinzufügen",
+    "selectTeam": "Mannschaft auswählen",
+    "content": "Deine Phrase",
+    "contentPlaceholder": "Gib hier deine Phrase ein...",
+    "author": "Dein Name (optional)",
+    "authorPlaceholder": "Anonym",
+    "submit": "Phrase hinzufügen",
+    "success": "Phrase erfolgreich hinzugefügt!",
+    "error": "Fehler beim Hinzufügen der Phrase"
+  },
+  "draw": {
+    "title": "Ziehung",
+    "subtitle": "Lass das Schicksal wählen!",
+    "options": {
+      "excludeDrawn": "Bereits gezogene Phrasen ausschließen",
+      "filterByTeam": "Nach Mannschaft filtern",
+      "sessionName": "Sitzungsname",
+      "includeSeeder": "Vordefinierte Phrasen einbeziehen"
+    },
+    "stats": {
+      "remaining": "Verbleibende Phrasen",
+      "total": "Gesamt",
+      "drawn": "Gezogen"
+    },
+    "button": {
+      "start": "Ziehung starten",
+      "spinning": "Ziehe...",
+      "again": "Neue Ziehung"
+    },
+    "result": {
+      "title": "Das Schicksal hat gesprochen!",
+      "team": "Mannschaft",
+      "phrase": "Phrase",
+      "author": "Von"
+    },
+    "noMorePhrases": {
+      "title": "Keine Phrasen mehr verfügbar",
+      "message": "Alle Phrasen wurden gezogen.",
+      "reset": "Phrasen zurücksetzen"
+    },
+    "reset": {
+      "button": "Zurücksetzen",
+      "confirm": "Möchtest du wirklich alle Phrasen zurücksetzen?",
+      "success": "{{count}} Phrasen zurückgesetzt"
+    }
+  },
+  "history": {
+    "title": "Ziehungsverlauf",
+    "empty": "Keine Ziehungen im Verlauf",
+    "session": "Sitzung",
+    "allSessions": "Alle Sitzungen",
+    "delete": "Löschen",
+    "deleteSession": "Sitzung löschen"
+  },
+  "phrases": {
+    "title": "Alle Phrasen",
+    "subtitle": "Alle Spielphrasen anzeigen und verwalten",
+    "empty": "Keine Phrasen gefunden",
+    "filters": {
+      "team": "Mannschaft",
+      "status": "Status",
+      "author": "Autor",
+      "all": "Alle",
+      "notDrawn": "Nicht gezogen",
+      "drawn": "Bereits gezogen",
+      "searchAuthor": "Nach Autor suchen...",
+      "hideSeeder": "Vordefinierte Phrasen ausblenden"
+    },
+    "stats": {
+      "showing": "Angezeigt",
+      "total": "Gesamt",
+      "user": "Benutzer",
+      "seeder": "Vordefiniert"
+    },
+    "badge": {
+      "drawn": "Gezogen",
+      "available": "Verfügbar",
+      "seeder": "Bot"
+    },
+    "by": "Von",
+    "drawnOn": "Gezogen am"
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "language": "Sprache",
+    "sound": {
+      "title": "Ton",
+      "enabled": "Aktiviert",
+      "disabled": "Deaktiviert",
+      "volume": "Lautstärke"
+    },
+    "theme": {
+      "title": "Thema",
+      "dark": "Dunkel",
+      "light": "Hell"
+    }
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Ein Fehler ist aufgetreten",
+    "retry": "Wiederholen",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Zurück"
+  }
+}

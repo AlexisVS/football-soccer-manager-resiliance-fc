@@ -1,0 +1,157 @@
+{
+  "app": {
+    "name": "Resiliance FC",
+    "tagline": "Il gioco tra amici"
+  },
+  "nav": {
+    "home": "Home",
+    "teams": "Squadre",
+    "phrases": "Frasi",
+    "addPhrase": "Aggiungi",
+    "draw": "Estrazione",
+    "history": "Storico"
+  },
+  "home": {
+    "title": "Benvenuto su Resiliance FC",
+    "subtitle": "Scegli la tua squadra, codifica le tue frasi e lascia decidere il destino!",
+    "stats": {
+      "teams": "Squadre",
+      "phrases": "Frasi",
+      "draws": "Estrazioni"
+    },
+    "quickActions": {
+      "title": "Azioni rapide",
+      "addPhrase": "Nuova frase",
+      "startDraw": "Inizia estrazione"
+    },
+    "recentDraws": {
+      "title": "Estrazioni recenti",
+      "empty": "Nessuna estrazione per ora",
+      "viewAll": "Vedi tutto"
+    }
+  },
+  "teams": {
+    "title": "Squadre",
+    "search": "Cerca squadra...",
+    "filters": {
+      "all": "Tutte",
+      "country": "Paese",
+      "league": "Lega"
+    },
+    "empty": "Nessuna squadra trovata",
+    "count": "{{count}} squadra",
+    "count_plural": "{{count}} squadre"
+  },
+  "phrase": {
+    "title": "Aggiungi una frase",
+    "selectTeam": "Seleziona squadra",
+    "content": "La tua frase",
+    "contentPlaceholder": "Inserisci la tua frase qui...",
+    "author": "Il tuo nome (opzionale)",
+    "authorPlaceholder": "Anonimo",
+    "submit": "Aggiungi frase",
+    "success": "Frase aggiunta con successo!",
+    "error": "Errore nell'aggiunta della frase"
+  },
+  "draw": {
+    "title": "Estrazione",
+    "subtitle": "Lascia scegliere il destino!",
+    "options": {
+      "excludeDrawn": "Escludi frasi già estratte",
+      "filterByTeam": "Filtra per squadra",
+      "sessionName": "Nome sessione",
+      "includeSeeder": "Includi frasi pre-definite"
+    },
+    "stats": {
+      "remaining": "Frasi rimanenti",
+      "total": "Totale",
+      "drawn": "Estratte"
+    },
+    "button": {
+      "start": "Inizia estrazione",
+      "spinning": "Estrazione in corso...",
+      "again": "Nuova estrazione"
+    },
+    "result": {
+      "title": "Il destino ha parlato!",
+      "team": "Squadra",
+      "phrase": "Frase",
+      "author": "Da"
+    },
+    "noMorePhrases": {
+      "title": "Nessuna frase disponibile",
+      "message": "Tutte le frasi sono state estratte.",
+      "reset": "Reimposta frasi"
+    },
+    "reset": {
+      "button": "Reimposta",
+      "confirm": "Vuoi davvero reimpostare tutte le frasi?",
+      "success": "{{count}} frasi reimpostate"
+    }
+  },
+  "history": {
+    "title": "Storico estrazioni",
+    "empty": "Nessuna estrazione nello storico",
+    "session": "Sessione",
+    "allSessions": "Tutte le sessioni",
+    "delete": "Elimina",
+    "deleteSession": "Elimina sessione"
+  },
+  "phrases": {
+    "title": "Tutte le frasi",
+    "subtitle": "Visualizza e gestisci tutte le frasi del gioco",
+    "empty": "Nessuna frase trovata",
+    "filters": {
+      "team": "Squadra",
+      "status": "Stato",
+      "author": "Autore",
+      "all": "Tutti",
+      "notDrawn": "Non estratte",
+      "drawn": "Già estratte",
+      "searchAuthor": "Cerca per autore...",
+      "hideSeeder": "Nascondi frasi pre-definite"
+    },
+    "stats": {
+      "showing": "Mostrate",
+      "total": "Totale",
+      "user": "Utente",
+      "seeder": "Pre-definite"
+    },
+    "badge": {
+      "drawn": "Estratta",
+      "available": "Disponibile",
+      "seeder": "Bot"
+    },
+    "by": "Da",
+    "drawnOn": "Estratta il"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "language": "Lingua",
+    "sound": {
+      "title": "Suono",
+      "enabled": "Attivato",
+      "disabled": "Disattivato",
+      "volume": "Volume"
+    },
+    "theme": {
+      "title": "Tema",
+      "dark": "Scuro",
+      "light": "Chiaro"
+    }
+  },
+  "common": {
+    "loading": "Caricamento...",
+    "error": "Si è verificato un errore",
+    "retry": "Riprova",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "save": "Salva",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "close": "Chiudi",
+    "back": "Indietro",
+    "next": "Avanti",
+    "previous": "Precedente"
+  }
+}

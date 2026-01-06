@@ -1,0 +1,157 @@
+{
+  "app": {
+    "name": "Resiliance FC",
+    "tagline": "El juego entre amigos"
+  },
+  "nav": {
+    "home": "Inicio",
+    "teams": "Equipos",
+    "phrases": "Frases",
+    "addPhrase": "Añadir",
+    "draw": "Sorteo",
+    "history": "Historial"
+  },
+  "home": {
+    "title": "Bienvenido a Resiliance FC",
+    "subtitle": "¡Elige tu equipo, codifica tus frases y deja que el destino decida!",
+    "stats": {
+      "teams": "Equipos",
+      "phrases": "Frases",
+      "draws": "Sorteos"
+    },
+    "quickActions": {
+      "title": "Acciones rápidas",
+      "addPhrase": "Nueva frase",
+      "startDraw": "Iniciar sorteo"
+    },
+    "recentDraws": {
+      "title": "Sorteos recientes",
+      "empty": "Sin sorteos por ahora",
+      "viewAll": "Ver todo"
+    }
+  },
+  "teams": {
+    "title": "Equipos",
+    "search": "Buscar equipo...",
+    "filters": {
+      "all": "Todos",
+      "country": "País",
+      "league": "Liga"
+    },
+    "empty": "No se encontraron equipos",
+    "count": "{{count}} equipo",
+    "count_plural": "{{count}} equipos"
+  },
+  "phrase": {
+    "title": "Añadir una frase",
+    "selectTeam": "Seleccionar equipo",
+    "content": "Tu frase",
+    "contentPlaceholder": "Escribe tu frase aquí...",
+    "author": "Tu nombre (opcional)",
+    "authorPlaceholder": "Anónimo",
+    "submit": "Añadir frase",
+    "success": "¡Frase añadida con éxito!",
+    "error": "Error al añadir la frase"
+  },
+  "draw": {
+    "title": "Sorteo",
+    "subtitle": "¡Que el destino elija!",
+    "options": {
+      "excludeDrawn": "Excluir frases ya sorteadas",
+      "filterByTeam": "Filtrar por equipo",
+      "sessionName": "Nombre de sesión",
+      "includeSeeder": "Incluir frases predefinidas"
+    },
+    "stats": {
+      "remaining": "Frases restantes",
+      "total": "Total",
+      "drawn": "Sorteadas"
+    },
+    "button": {
+      "start": "Iniciar sorteo",
+      "spinning": "Sorteando...",
+      "again": "Nuevo sorteo"
+    },
+    "result": {
+      "title": "¡El destino ha hablado!",
+      "team": "Equipo",
+      "phrase": "Frase",
+      "author": "Por"
+    },
+    "noMorePhrases": {
+      "title": "No hay más frases disponibles",
+      "message": "Todas las frases han sido sorteadas.",
+      "reset": "Reiniciar frases"
+    },
+    "reset": {
+      "button": "Reiniciar",
+      "confirm": "¿Realmente quieres reiniciar todas las frases?",
+      "success": "{{count}} frases reiniciadas"
+    }
+  },
+  "history": {
+    "title": "Historial de sorteos",
+    "empty": "Sin sorteos en el historial",
+    "session": "Sesión",
+    "allSessions": "Todas las sesiones",
+    "delete": "Eliminar",
+    "deleteSession": "Eliminar sesión"
+  },
+  "phrases": {
+    "title": "Todas las frases",
+    "subtitle": "Consulta y gestiona todas las frases del juego",
+    "empty": "No se encontraron frases",
+    "filters": {
+      "team": "Equipo",
+      "status": "Estado",
+      "author": "Autor",
+      "all": "Todos",
+      "notDrawn": "No sorteadas",
+      "drawn": "Ya sorteadas",
+      "searchAuthor": "Buscar por autor...",
+      "hideSeeder": "Ocultar frases predefinidas"
+    },
+    "stats": {
+      "showing": "Mostrando",
+      "total": "Total",
+      "user": "Usuario",
+      "seeder": "Predefinidas"
+    },
+    "badge": {
+      "drawn": "Sorteada",
+      "available": "Disponible",
+      "seeder": "Bot"
+    },
+    "by": "Por",
+    "drawnOn": "Sorteada el"
+  },
+  "settings": {
+    "title": "Configuración",
+    "language": "Idioma",
+    "sound": {
+      "title": "Sonido",
+      "enabled": "Activado",
+      "disabled": "Desactivado",
+      "volume": "Volumen"
+    },
+    "theme": {
+      "title": "Tema",
+      "dark": "Oscuro",
+      "light": "Claro"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "retry": "Reintentar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "close": "Cerrar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior"
+  }
+}

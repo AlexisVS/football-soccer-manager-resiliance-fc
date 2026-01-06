@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="pitch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#16a34a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#eab308"/>
+      <stop offset="100%" style="stop-color:#ca8a04"/>
+    </linearGradient>
+  </defs>
+  <!-- Football -->
+  <circle cx="50" cy="50" r="45" fill="url(#pitch)" stroke="#16a34a" stroke-width="3"/>
+  <!-- Pentagon pattern -->
+  <polygon points="50,20 65,35 60,55 40,55 35,35" fill="#1a1a1a" opacity="0.3"/>
+  <!-- R for Resiliance -->
+  <text x="50" y="62" font-family="Impact, sans-serif" font-size="40" fill="white" text-anchor="middle" font-weight="bold">R</text>
+  <!-- Star -->
+  <polygon points="50,5 52,12 60,12 54,17 56,25 50,20 44,25 46,17 40,12 48,12" fill="url(#gold)"/>
+</svg>

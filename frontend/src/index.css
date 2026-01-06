@@ -1,0 +1,359 @@
+@import 'tailwindcss';
+
+/* OKLCH Color System - Sport Theme */
+@theme {
+  /* Primary Colors - Stadium Green */
+  --color-pitch-50: oklch(0.98 0.02 140);
+  --color-pitch-100: oklch(0.95 0.05 140);
+  --color-pitch-200: oklch(0.88 0.1 140);
+  --color-pitch-300: oklch(0.78 0.15 140);
+  --color-pitch-400: oklch(0.68 0.18 140);
+  --color-pitch-500: oklch(0.58 0.2 140);
+  --color-pitch-600: oklch(0.48 0.18 140);
+  --color-pitch-700: oklch(0.40 0.15 140);
+  --color-pitch-800: oklch(0.33 0.12 140);
+  --color-pitch-900: oklch(0.27 0.09 140);
+  --color-pitch-950: oklch(0.18 0.06 140);
+
+  /* Secondary Colors - Victory Gold */
+  --color-gold-50: oklch(0.98 0.03 85);
+  --color-gold-100: oklch(0.95 0.08 85);
+  --color-gold-200: oklch(0.90 0.12 85);
+  --color-gold-300: oklch(0.85 0.16 85);
+  --color-gold-400: oklch(0.78 0.18 85);
+  --color-gold-500: oklch(0.70 0.18 85);
+  --color-gold-600: oklch(0.60 0.16 80);
+  --color-gold-700: oklch(0.50 0.14 80);
+  --color-gold-800: oklch(0.42 0.12 80);
+  --color-gold-900: oklch(0.35 0.10 80);
+
+  /* Accent Colors - Energy Red */
+  --color-energy-50: oklch(0.98 0.02 25);
+  --color-energy-100: oklch(0.94 0.05 25);
+  --color-energy-200: oklch(0.88 0.12 25);
+  --color-energy-300: oklch(0.78 0.18 25);
+  --color-energy-400: oklch(0.68 0.22 25);
+  --color-energy-500: oklch(0.58 0.24 25);
+  --color-energy-600: oklch(0.50 0.22 25);
+  --color-energy-700: oklch(0.42 0.18 25);
+  --color-energy-800: oklch(0.35 0.14 25);
+  --color-energy-900: oklch(0.28 0.10 25);
+
+  /* Neutral Colors - Stadium Lights */
+  --color-stadium-50: oklch(0.98 0 0);
+  --color-stadium-100: oklch(0.95 0 0);
+  --color-stadium-200: oklch(0.90 0 0);
+  --color-stadium-300: oklch(0.82 0 0);
+  --color-stadium-400: oklch(0.70 0 0);
+  --color-stadium-500: oklch(0.55 0 0);
+  --color-stadium-600: oklch(0.42 0 0);
+  --color-stadium-700: oklch(0.32 0 0);
+  --color-stadium-800: oklch(0.22 0 0);
+  --color-stadium-900: oklch(0.15 0.005 250);
+  --color-stadium-950: oklch(0.10 0.01 250);
+
+  /* Lines - White Pitch Lines */
+  --color-line: oklch(1 0 0);
+  --color-line-faded: oklch(0.95 0 0 / 0.6);
+
+  /* Shadows with OKLCH */
+  --shadow-glow-green: 0 0 20px oklch(0.58 0.2 140 / 0.5);
+  --shadow-glow-gold: 0 0 20px oklch(0.70 0.18 85 / 0.5);
+  --shadow-glow-red: 0 0 20px oklch(0.58 0.24 25 / 0.5);
+
+  /* Typography - Sport Style */
+  /* Bebas Neue for headings - authentic football typography */
+  --font-display: 'Bebas Neue', 'Impact', 'Arial Black', sans-serif;
+  /* Inter for body text - clean and readable */
+  --font-sport: 'Inter', system-ui, sans-serif;
+
+  /* Spacing */
+  --spacing-field: 2rem;
+
+  /* Border Radius */
+  --radius-card: 1rem;
+  --radius-button: 0.5rem;
+  --radius-badge: 9999px;
+}
+
+/* Base Styles */
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+
+  html {
+    font-family: var(--font-sport);
+  }
+
+  /* Lenis smooth scroll */
+  html.lenis, html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-scrolling iframe {
+    pointer-events: none;
+  }
+
+  /* Respect user preference for reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-stadium-950 text-stadium-100 antialiased;
+    min-height: 100dvh;
+    background-image:
+      linear-gradient(to bottom, oklch(0.10 0.01 250 / 0.7), oklch(0.10 0.01 250 / 0.85)),
+      url('/images/stadium.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    /* Mobile: show bottom center (the pitch) */
+    background-position: center bottom;
+  }
+
+  /* Desktop: show more of the image */
+  @media (min-width: 768px) {
+    body {
+      background-position: center center;
+      background-image:
+        linear-gradient(to bottom, oklch(0.10 0.01 250 / 0.6), oklch(0.10 0.01 250 / 0.8)),
+        url('/images/stadium.jpg');
+    }
+  }
+
+  /* Headings with Football Font */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    @apply text-5xl md:text-7xl font-bold tracking-wider;
+  }
+
+  h2 {
+    @apply text-3xl md:text-5xl font-bold tracking-wide;
+  }
+
+  h3 {
+    @apply text-2xl md:text-3xl font-semibold;
+  }
+
+  h4 {
+    @apply text-xl md:text-2xl font-semibold;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-stadium-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-pitch-600 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-pitch-500;
+  }
+}
+
+/* Component Layer */
+@layer components {
+  /* Card Styles */
+  .card {
+    @apply bg-stadium-900/80 backdrop-blur-sm rounded-[var(--radius-card)] border border-stadium-700/50;
+    @apply shadow-lg transition-all duration-300;
+  }
+
+  .card:hover {
+    @apply border-pitch-500/50 shadow-[var(--shadow-glow-green)];
+  }
+
+  /* Button Styles */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2;
+    @apply px-6 py-3 rounded-[var(--radius-button)] font-semibold;
+    @apply transition-all duration-200 ease-out;
+    @apply focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-stadium-900;
+  }
+
+  .btn-primary {
+    @apply bg-pitch-500 text-white hover:bg-pitch-400;
+    @apply focus:ring-pitch-500;
+    @apply active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply bg-gold-500 text-stadium-900 hover:bg-gold-400;
+    @apply focus:ring-gold-500;
+    @apply active:scale-95;
+  }
+
+  .btn-danger {
+    @apply bg-energy-500 text-white hover:bg-energy-400;
+    @apply focus:ring-energy-500;
+    @apply active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply bg-transparent text-stadium-200 hover:bg-stadium-800 hover:text-white;
+    @apply focus:ring-stadium-500;
+  }
+
+  /* Input Styles */
+  .input {
+    @apply w-full px-4 py-3 rounded-[var(--radius-button)];
+    @apply bg-stadium-800 border border-stadium-600;
+    @apply text-stadium-100 placeholder:text-stadium-500;
+    @apply transition-all duration-200;
+    @apply focus:outline-none focus:border-pitch-500 focus:ring-2 focus:ring-pitch-500/20;
+  }
+
+  /* Badge Styles */
+  .badge {
+    @apply inline-flex items-center px-3 py-1;
+    @apply text-xs font-semibold rounded-[var(--radius-badge)];
+    @apply bg-stadium-700 text-stadium-200;
+  }
+
+  .badge-pitch {
+    @apply bg-pitch-500/20 text-pitch-300 border border-pitch-500/30;
+  }
+
+  .badge-gold {
+    @apply bg-gold-500/20 text-gold-300 border border-gold-500/30;
+  }
+
+  /* Field Pattern Background */
+  .field-pattern {
+    background-image:
+      linear-gradient(90deg, oklch(0.58 0.2 140 / 0.03) 1px, transparent 1px),
+      linear-gradient(oklch(0.58 0.2 140 / 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+
+  /* Stadium Glow Effect */
+  .stadium-glow {
+    position: relative;
+  }
+
+  .stadium-glow::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(
+      45deg,
+      oklch(0.58 0.2 140 / 0.3),
+      oklch(0.70 0.18 85 / 0.3),
+      oklch(0.58 0.2 140 / 0.3)
+    );
+    border-radius: inherit;
+    z-index: -1;
+    filter: blur(10px);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .stadium-glow:hover::before {
+    opacity: 1;
+  }
+}
+
+/* Utility Layer */
+@layer utilities {
+  /* Text Gradient */
+  .text-gradient-sport {
+    @apply bg-gradient-to-r from-pitch-400 via-gold-400 to-pitch-400 bg-clip-text text-transparent;
+  }
+
+  /* Pulse Animation for Draw */
+  .pulse-draw {
+    animation: pulse-draw 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse-draw {
+    0%, 100% {
+      box-shadow: 0 0 0 0 oklch(0.58 0.2 140 / 0.7);
+    }
+    50% {
+      box-shadow: 0 0 0 20px oklch(0.58 0.2 140 / 0);
+    }
+  }
+
+  /* Spin Animation for Wheel */
+  .spin-wheel {
+    animation: spin-wheel 4s cubic-bezier(0.17, 0.67, 0.12, 0.99) forwards;
+  }
+
+  @keyframes spin-wheel {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(calc(360deg * 5 + var(--final-rotation, 0deg)));
+    }
+  }
+
+  /* Bounce In Animation */
+  .bounce-in {
+    animation: bounce-in 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+
+  @keyframes bounce-in {
+    0% {
+      transform: scale(0);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.1);
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  /* Shimmer Effect */
+  .shimmer {
+    background: linear-gradient(
+      90deg,
+      oklch(0.22 0 0) 0%,
+      oklch(0.32 0 0) 50%,
+      oklch(0.22 0 0) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+}

@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# PID files
+*.pid
+.resiliance-fc.pid
+
+# Seeder history (optional - uncomment if you want to track)
+# backend/src/seeders/history/
+
+# Team logos cache (large binary files)
+backend/data/logos/
+
+# Vite
+frontend/.vite/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Vitest
+.vitest/

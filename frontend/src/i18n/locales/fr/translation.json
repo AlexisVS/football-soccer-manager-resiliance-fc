@@ -1,0 +1,157 @@
+{
+  "app": {
+    "name": "Resiliance FC",
+    "tagline": "Le jeu entre amis"
+  },
+  "nav": {
+    "home": "Accueil",
+    "teams": "Équipes",
+    "phrases": "Phrases",
+    "addPhrase": "Ajouter",
+    "draw": "Tirage",
+    "history": "Historique"
+  },
+  "home": {
+    "title": "Bienvenue sur Resiliance FC",
+    "subtitle": "Choisissez votre équipe, encodez vos phrases, et que le sort décide !",
+    "stats": {
+      "teams": "Équipes",
+      "phrases": "Phrases",
+      "draws": "Tirages"
+    },
+    "quickActions": {
+      "title": "Actions rapides",
+      "addPhrase": "Nouvelle phrase",
+      "startDraw": "Lancer un tirage"
+    },
+    "recentDraws": {
+      "title": "Derniers tirages",
+      "empty": "Aucun tirage pour le moment",
+      "viewAll": "Voir tout"
+    }
+  },
+  "teams": {
+    "title": "Équipes",
+    "search": "Rechercher une équipe...",
+    "filters": {
+      "all": "Toutes",
+      "country": "Pays",
+      "league": "Ligue"
+    },
+    "empty": "Aucune équipe trouvée",
+    "count": "{{count}} équipe",
+    "count_plural": "{{count}} équipes"
+  },
+  "phrase": {
+    "title": "Ajouter une phrase",
+    "selectTeam": "Choisir une équipe",
+    "content": "Votre phrase",
+    "contentPlaceholder": "Entrez votre phrase ici...",
+    "author": "Votre nom (optionnel)",
+    "authorPlaceholder": "Anonyme",
+    "submit": "Ajouter la phrase",
+    "success": "Phrase ajoutée avec succès !",
+    "error": "Erreur lors de l'ajout de la phrase"
+  },
+  "draw": {
+    "title": "Tirage au sort",
+    "subtitle": "Que le destin choisisse !",
+    "options": {
+      "excludeDrawn": "Exclure les phrases déjà tirées",
+      "filterByTeam": "Filtrer par équipe",
+      "sessionName": "Nom de la session",
+      "includeSeeder": "Inclure les phrases pré-définies"
+    },
+    "stats": {
+      "remaining": "Phrases restantes",
+      "total": "Total",
+      "drawn": "Tirées"
+    },
+    "button": {
+      "start": "Lancer le tirage",
+      "spinning": "Tirage en cours...",
+      "again": "Nouveau tirage"
+    },
+    "result": {
+      "title": "Le sort a parlé !",
+      "team": "Équipe",
+      "phrase": "Phrase",
+      "author": "Par"
+    },
+    "noMorePhrases": {
+      "title": "Plus de phrases disponibles",
+      "message": "Toutes les phrases ont été tirées.",
+      "reset": "Réinitialiser les phrases"
+    },
+    "reset": {
+      "button": "Réinitialiser",
+      "confirm": "Voulez-vous vraiment réinitialiser toutes les phrases ?",
+      "success": "{{count}} phrases réinitialisées"
+    }
+  },
+  "history": {
+    "title": "Historique des tirages",
+    "empty": "Aucun tirage dans l'historique",
+    "session": "Session",
+    "allSessions": "Toutes les sessions",
+    "delete": "Supprimer",
+    "deleteSession": "Supprimer la session"
+  },
+  "phrases": {
+    "title": "Toutes les phrases",
+    "subtitle": "Consultez et gérez toutes les phrases du jeu",
+    "empty": "Aucune phrase trouvée",
+    "filters": {
+      "team": "Équipe",
+      "status": "Statut",
+      "author": "Auteur",
+      "all": "Tous",
+      "notDrawn": "Non tirées",
+      "drawn": "Déjà tirées",
+      "searchAuthor": "Rechercher par auteur...",
+      "hideSeeder": "Masquer les phrases pré-définies"
+    },
+    "stats": {
+      "showing": "Affichées",
+      "total": "Total",
+      "user": "Utilisateur",
+      "seeder": "Pré-définies"
+    },
+    "badge": {
+      "drawn": "Tirée",
+      "available": "Disponible",
+      "seeder": "Bot"
+    },
+    "by": "Par",
+    "drawnOn": "Tirée le"
+  },
+  "settings": {
+    "title": "Paramètres",
+    "language": "Langue",
+    "sound": {
+      "title": "Son",
+      "enabled": "Activé",
+      "disabled": "Désactivé",
+      "volume": "Volume"
+    },
+    "theme": {
+      "title": "Thème",
+      "dark": "Sombre",
+      "light": "Clair"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "save": "Sauvegarder",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent"
+  }
+}

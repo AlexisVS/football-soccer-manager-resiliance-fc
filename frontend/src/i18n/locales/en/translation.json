@@ -1,0 +1,157 @@
+{
+  "app": {
+    "name": "Resiliance FC",
+    "tagline": "The game between friends"
+  },
+  "nav": {
+    "home": "Home",
+    "teams": "Teams",
+    "phrases": "Phrases",
+    "addPhrase": "Add",
+    "draw": "Draw",
+    "history": "History"
+  },
+  "home": {
+    "title": "Welcome to Resiliance FC",
+    "subtitle": "Choose your team, encode your phrases, and let fate decide!",
+    "stats": {
+      "teams": "Teams",
+      "phrases": "Phrases",
+      "draws": "Draws"
+    },
+    "quickActions": {
+      "title": "Quick actions",
+      "addPhrase": "New phrase",
+      "startDraw": "Start a draw"
+    },
+    "recentDraws": {
+      "title": "Recent draws",
+      "empty": "No draws yet",
+      "viewAll": "View all"
+    }
+  },
+  "teams": {
+    "title": "Teams",
+    "search": "Search for a team...",
+    "filters": {
+      "all": "All",
+      "country": "Country",
+      "league": "League"
+    },
+    "empty": "No teams found",
+    "count": "{{count}} team",
+    "count_plural": "{{count}} teams"
+  },
+  "phrase": {
+    "title": "Add a phrase",
+    "selectTeam": "Select a team",
+    "content": "Your phrase",
+    "contentPlaceholder": "Enter your phrase here...",
+    "author": "Your name (optional)",
+    "authorPlaceholder": "Anonymous",
+    "submit": "Add phrase",
+    "success": "Phrase added successfully!",
+    "error": "Error adding the phrase"
+  },
+  "draw": {
+    "title": "Draw",
+    "subtitle": "Let destiny choose!",
+    "options": {
+      "excludeDrawn": "Exclude already drawn phrases",
+      "filterByTeam": "Filter by team",
+      "sessionName": "Session name",
+      "includeSeeder": "Include pre-defined phrases"
+    },
+    "stats": {
+      "remaining": "Remaining phrases",
+      "total": "Total",
+      "drawn": "Drawn"
+    },
+    "button": {
+      "start": "Start draw",
+      "spinning": "Drawing...",
+      "again": "Draw again"
+    },
+    "result": {
+      "title": "Fate has spoken!",
+      "team": "Team",
+      "phrase": "Phrase",
+      "author": "By"
+    },
+    "noMorePhrases": {
+      "title": "No more phrases available",
+      "message": "All phrases have been drawn.",
+      "reset": "Reset phrases"
+    },
+    "reset": {
+      "button": "Reset",
+      "confirm": "Do you really want to reset all phrases?",
+      "success": "{{count}} phrases reset"
+    }
+  },
+  "history": {
+    "title": "Draw history",
+    "empty": "No draws in history",
+    "session": "Session",
+    "allSessions": "All sessions",
+    "delete": "Delete",
+    "deleteSession": "Delete session"
+  },
+  "phrases": {
+    "title": "All phrases",
+    "subtitle": "View and manage all game phrases",
+    "empty": "No phrases found",
+    "filters": {
+      "team": "Team",
+      "status": "Status",
+      "author": "Author",
+      "all": "All",
+      "notDrawn": "Not drawn",
+      "drawn": "Already drawn",
+      "searchAuthor": "Search by author...",
+      "hideSeeder": "Hide pre-defined phrases"
+    },
+    "stats": {
+      "showing": "Showing",
+      "total": "Total",
+      "user": "User",
+      "seeder": "Pre-defined"
+    },
+    "badge": {
+      "drawn": "Drawn",
+      "available": "Available",
+      "seeder": "Bot"
+    },
+    "by": "By",
+    "drawnOn": "Drawn on"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "sound": {
+      "title": "Sound",
+      "enabled": "Enabled",
+      "disabled": "Disabled",
+      "volume": "Volume"
+    },
+    "theme": {
+      "title": "Theme",
+      "dark": "Dark",
+      "light": "Light"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous"
+  }
+}
