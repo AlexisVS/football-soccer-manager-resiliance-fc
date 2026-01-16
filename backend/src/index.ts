@@ -46,6 +46,28 @@ async function main() {
     prefix: '/public/',
   });
 
+  // Serve frontend static files in production mode
+  const isProduction = process.env['NODE_ENV'] === 'production';
+  const frontendDistPath = join(__dirname, '..', '..', 'frontend', 'dist');
+
+  if (isProduction) {
+    await fastify.register(fastifyStatic, {
+      root: frontendDistPath,
+      prefix: '/',
+      decorateReply: false, // Already decorated by first registration
+    });
+
+    // SPA fallback: serve index.html for non-API, non-static routes
+    fastify.setNotFoundHandler(async (request, reply) => {
+      // If it's an API route, return 404 JSON
+      if (request.url.startsWith('/api/') || request.url.startsWith('/public/')) {
+        return reply.status(404).send({ error: 'Not Found' });
+      }
+      // For all other routes, serve the SPA
+      return reply.sendFile('index.html', frontendDistPath);
+    });
+  }
+
   // Initialize database and repositories
   const db = getDatabase();
   const teamRepository = new TeamRepository(db);

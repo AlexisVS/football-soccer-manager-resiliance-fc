@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Resiliance FC - Initialization Script
-# This script sets up the project for first-time use
+# This script builds the Docker image and initializes the application
 
 set -e
 
@@ -10,40 +10,31 @@ echo "  Resiliance FC - Initialization"
 echo "==================================="
 echo ""
 
-# Check Node.js version
-NODE_VERSION=$(node -v 2>/dev/null || echo "not found")
-if [[ "$NODE_VERSION" == "not found" ]]; then
-    echo "Error: Node.js is not installed. Please install Node.js >= 20.0.0"
+# Check if Docker is installed
+if ! command -v docker &> /dev/null; then
+    echo "Error: Docker is not installed. Please install Docker first."
     exit 1
 fi
 
-echo "Node.js version: $NODE_VERSION"
+# Check if docker compose is available
+if ! docker compose version &> /dev/null; then
+    echo "Error: Docker Compose is not available. Please install Docker Compose."
+    exit 1
+fi
+
+echo "Docker version: $(docker --version)"
+echo "Docker Compose version: $(docker compose version --short)"
+echo ""
 
 # Check if we're in the right directory
-if [[ ! -f "package.json" ]]; then
-    echo "Error: package.json not found. Please run this script from the project root."
+if [[ ! -f "docker-compose.yml" ]]; then
+    echo "Error: docker-compose.yml not found. Please run this script from the project root."
     exit 1
 fi
 
-# Install dependencies
-echo ""
-echo "Installing dependencies..."
-npm install
-
-# Build shared types
-echo ""
-echo "Building shared types..."
-npm run build -w shared
-
-# Run database migrations
-echo ""
-echo "Running database migrations..."
-npm run db:migrate -w backend
-
-# Seed database with demo data
-echo ""
-echo "Seeding database with demo data..."
-npm run seed -w backend
+# Build the Docker image
+echo "Building Docker image..."
+docker compose build
 
 echo ""
 echo "==================================="
@@ -53,6 +44,6 @@ echo ""
 echo "To start the application, run:"
 echo "  ./start.sh"
 echo ""
-echo "Or manually with:"
-echo "  npm run dev"
+echo "The application will be available at:"
+echo "  http://localhost:3000"
 echo ""

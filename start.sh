@@ -1,65 +1,65 @@
 #!/bin/bash
 
 # Resiliance FC - Start Script
-# This script starts both the backend and frontend servers
+# This script starts the application using Docker
 
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-PID_FILE="$SCRIPT_DIR/.resiliance-fc.pid"
+cd "$SCRIPT_DIR"
 
 echo "==================================="
 echo "  Resiliance FC - Starting..."
 echo "==================================="
 echo ""
 
-# Check if already running
-if [[ -f "$PID_FILE" ]]; then
-    OLD_PID=$(cat "$PID_FILE")
-    if kill -0 "$OLD_PID" 2>/dev/null; then
-        echo "Application is already running (PID: $OLD_PID)"
-        echo "Use ./stop.sh to stop it first."
-        exit 1
-    else
-        rm -f "$PID_FILE"
-    fi
-fi
-
-# Check if we're in the right directory
-if [[ ! -f "package.json" ]]; then
-    echo "Error: package.json not found. Please run this script from the project root."
+# Check if Docker is installed
+if ! command -v docker &> /dev/null; then
+    echo "Error: Docker is not installed. Please install Docker first."
     exit 1
 fi
 
-# Check if node_modules exists
-if [[ ! -d "node_modules" ]]; then
-    echo "Dependencies not installed. Running init script first..."
-    ./init.sh
+# Check if we're in the right directory
+if [[ ! -f "docker-compose.yml" ]]; then
+    echo "Error: docker-compose.yml not found. Please run this script from the project root."
+    exit 1
+fi
+
+# Check if container is already running
+if docker compose ps --status running 2>/dev/null | grep -q "resiliance-fc"; then
+    echo "Application is already running."
+    echo ""
+    echo "Use ./stop.sh to stop it first, or check logs with:"
+    echo "  docker compose logs -f"
+    exit 0
+fi
+
+# Check if image exists, if not build it
+if ! docker images | grep -q "football-soccer-manager-resiliance-fc-app"; then
+    echo "Docker image not found. Building..."
+    docker compose build
+    echo ""
 fi
 
 # Start the application
-echo "Starting backend and frontend..."
-npm run dev &
-APP_PID=$!
-
-# Save PID
-echo $APP_PID > "$PID_FILE"
+echo "Starting application..."
+docker compose up -d --build
 
 echo ""
 echo "==================================="
 echo "  Resiliance FC - Started!"
 echo "==================================="
 echo ""
-echo "Backend:  http://localhost:3000"
-echo "Frontend: http://localhost:5173"
+echo "Application: http://localhost:3000"
 echo ""
-echo "Process PID: $APP_PID"
-echo ""
-echo "To stop the application, run:"
-echo "  ./stop.sh"
-echo ""
-echo "Or press Ctrl+C to stop."
+echo "Useful commands:"
+echo "  View logs:    docker compose logs -f"
+echo "  Stop:         ./stop.sh"
+echo "  Shell:        docker compose exec app sh"
 echo ""
 
-# Wait for the process
-wait $APP_PID
+# Show initial logs
+echo "Recent logs:"
+echo "---"
+sleep 3
+docker compose logs --tail 20

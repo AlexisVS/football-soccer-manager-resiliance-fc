@@ -8,38 +8,88 @@ A web application for a fun game among friends around football. Choose clubs, cr
 - **Custom Phrases** - Associate phrases with your favorite teams
 - **Animated Draw** - Fortune wheel with confetti and sound effects
 - **History** - View draw history by session
-- **Multilingual** - Interface available in FR, EN, DE, IT, ES
+- **Multilingual** - Auto-detects browser language (FR, EN, DE, IT, ES)
 - **Responsive** - Mobile-optimized with smooth scroll (Lenis)
 
 ## Tech Stack
 
 ### Backend
-- **Runtime**: Node.js + TypeScript
+- **Runtime**: Node.js 20+ / TypeScript
 - **Framework**: Fastify
 - **ORM**: Drizzle ORM
 - **Database**: SQLite
 
 ### Frontend
-- **Framework**: React 18 + TypeScript
+- **Framework**: React 19 + TypeScript
 - **Bundler**: Vite
 - **Styling**: Tailwind CSS v4 (OKLCH colors)
 - **Animations**: Framer Motion
 - **Smooth Scroll**: Lenis
-- **i18n**: react-i18next
+- **i18n**: react-i18next (auto-detection)
 
-## Installation
+### Infrastructure
+- **Containerization**: Docker + Docker Compose
+- **Volumes**: Persistent data (SQLite DB + team logos)
+
+## Quick Start (Docker)
 
 ### Prerequisites
-- Node.js 18+
-- npm 9+
+- Docker
+- Docker Compose
 
-### Quick Setup
+### One Command Setup
 
 ```bash
-./init.sh
+./start.sh
 ```
 
-Or manually:
+This will:
+1. Build the Docker image
+2. Run database migrations
+3. Seed demo data (only on first run)
+4. Start the application
+
+### Access
+
+**http://localhost:3000**
+
+### Commands
+
+| Command | Description |
+|---------|-------------|
+| `./start.sh` | Build and start the application |
+| `./stop.sh` | Stop the application |
+| `./init.sh` | Build Docker image only |
+
+### Docker Compose Commands
+
+```bash
+# Start (with build)
+docker compose up --build
+
+# Start in background
+docker compose up -d --build
+
+# View logs
+docker compose logs -f
+
+# Stop
+docker compose down
+
+# Stop and remove data
+docker compose down -v
+
+# Shell access
+docker compose exec app sh
+```
+
+## Development (without Docker)
+
+### Prerequisites
+- Node.js 20+
+- npm 9+
+
+### Setup
 
 ```bash
 # Install dependencies
@@ -48,57 +98,15 @@ npm install
 # Build shared types
 npm run build -w shared
 
-# Create database
-npm run db:generate -w backend
+# Run migrations
 npm run db:migrate -w backend
 
-# Seed with data (optional)
+# Seed data
 npm run seed -w backend
-npm run seed:phrases:fr -w backend
+
+# Start dev servers (backend:3000 + frontend:5173)
+npm run dev
 ```
-
-## Usage
-
-### Start the Application
-
-```bash
-./start.sh
-```
-
-Or manually:
-
-```bash
-# Terminal 1 - Backend (port 3000)
-npm run dev -w backend
-
-# Terminal 2 - Frontend (port 5173)
-npm run dev -w frontend
-```
-
-### Stop the Application
-
-```bash
-./stop.sh
-```
-
-### Access
-
-- **Frontend**: http://localhost:5173
-- **Backend API**: http://localhost:3000
-
-## Scripts
-
-| Script | Description |
-|--------|-------------|
-| `./init.sh` | Full installation (dependencies, migrations, seed) |
-| `./start.sh` | Start backend and frontend |
-| `./stop.sh` | Stop the application |
-| `npm run dev -w backend` | Run backend in dev mode |
-| `npm run dev -w frontend` | Run frontend in dev mode |
-| `npm run build` | Production build |
-| `npm run lint` | Check code with ESLint |
-| `npm run typecheck` | Check TypeScript types |
-| `npm run test` | Run tests |
 
 ## Project Structure
 
@@ -112,7 +120,7 @@ resiliance-fc/
 │   │   ├── routes/            # Fastify API routes
 │   │   ├── db/                # Drizzle schema and migrations
 │   │   └── seeders/           # Seeders with history
-│   └── data/                  # SQLite database and logos
+│   └── data/                  # SQLite database
 │
 ├── frontend/
 │   ├── src/
@@ -120,17 +128,19 @@ resiliance-fc/
 │   │   ├── pages/             # Application pages
 │   │   ├── hooks/             # Custom hooks
 │   │   ├── services/          # API calls
-│   │   ├── contexts/          # React contexts (Sound, etc.)
-│   │   ├── i18n/              # Translations
+│   │   ├── contexts/          # React contexts
+│   │   ├── i18n/              # Translations (5 languages)
 │   │   └── types/             # TypeScript types
-│   └── public/
-│       └── images/            # Assets (stadium, logos)
+│   └── public/                # Static assets
 │
 ├── shared/                    # Shared types backend/frontend
 │
-├── init.sh                    # Installation script
-├── start.sh                   # Startup script
-└── stop.sh                    # Shutdown script
+├── Dockerfile                 # Multi-stage build
+├── docker-compose.yml         # Container orchestration
+├── docker-entrypoint.sh       # Init script (migrations + seed)
+├── init.sh                    # Build script
+├── start.sh                   # Start script
+└── stop.sh                    # Stop script
 ```
 
 ## API Endpoints
@@ -153,18 +163,28 @@ resiliance-fc/
 - `GET /api/draw/sessions` - List sessions
 - `DELETE /api/draw/sessions/:name` - Delete a session
 
+### Health
+- `GET /health` - Health check
+- `GET /api/stats` - Application statistics
+
 ## Configuration
 
 ### Environment Variables
 
-```env
-# Backend
-PORT=3000
-DATABASE_URL=./data/resiliance.db
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `PORT` | `3000` | Server port |
+| `HOST` | `0.0.0.0` | Server host |
+| `DATABASE_PATH` | `./data/resiliance-fc.db` | SQLite database path |
+| `LOG_LEVEL` | `info` | Log level |
+| `CORS_ORIGIN` | `*` | CORS origin |
 
-# Football APIs (optional for seeder)
-FOOTBALL_DATA_API_KEY=your_api_key
-```
+### Docker Volumes
+
+| Volume | Path | Description |
+|--------|------|-------------|
+| `resiliance-data` | `/app/backend/data` | SQLite database |
+| `resiliance-logos` | `/app/backend/public/images/teams` | Team logos |
 
 ## License
 

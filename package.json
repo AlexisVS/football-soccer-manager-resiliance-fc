@@ -22,7 +22,13 @@
     "typecheck": "npm run build -w shared && tsc -p backend/tsconfig.json --noEmit && tsc -p frontend/tsconfig.json --noEmit",
     "seed": "npm run seed -w backend",
     "db:migrate": "npm run db:migrate -w backend",
-    "db:studio": "npm run db:studio -w backend"
+    "db:studio": "npm run db:studio -w backend",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up --build",
+    "docker:up:detach": "docker compose up -d --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f",
+    "docker:shell": "docker compose exec app sh"
   },
   "devDependencies": {
     "concurrently": "^9.1.0"

@@ -1,0 +1,33 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: resiliance-fc
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - HOST=0.0.0.0
+      - PORT=3000
+      - DATABASE_PATH=/app/backend/data/resiliance-fc.db
+      - LOG_LEVEL=info
+      - CORS_ORIGIN=*
+    volumes:
+      # Persistent SQLite database
+      - resiliance-data:/app/backend/data
+      # Persistent team logos
+      - resiliance-logos:/app/backend/public/images/teams
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/health').then(r => process.exit(r.ok ? 0 : 1))"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  resiliance-data:
+    driver: local
+  resiliance-logos:
+    driver: local
